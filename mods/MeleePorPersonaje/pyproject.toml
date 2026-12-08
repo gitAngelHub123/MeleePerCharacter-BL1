@@ -1,0 +1,10 @@
+[project]
+name = "MeleePorPersonaje"
+version = "1.0.0"
+description = "Melee damage multiplier (x1 to x200) for each Borderlands GOTY Enhanced character. Only your character's slider is shown; each player uses their own setting."
+authors = [{ name = "Angel" }]
+license = "MIT"
+
+[tool.sdkmod]
+name = "Melee por personaje"
+supported_games = ["BL1E"]
